@@ -28,4 +28,4 @@ You can install this package directly from GitHub using the Unity Package Manage
 2. Go to **Window** > **Package Manager**.
 3. Click the **`+`** (plus) button in the top-left corner of the Package Manager window.
 4. Select **Add package from git URL...**.
-5. Paste the following URL and click **Add**: https://github.com/mivoky/FourthWallUnity
+5. Paste the following URL and click **Add**: https://github.com/mivoky/FourthWallUnity.git
