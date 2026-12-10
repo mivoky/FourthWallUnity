@@ -1,0 +1,10 @@
+{
+  "name": "com.mivoky.fourthwallunity",
+  "version": "0.0.1",
+  "displayName": "FourthWallUnity",
+  "description": "A library for interacting with the player's computer",
+  "unity": "2021.3",
+  "author": {
+    "name": "Mivoky"
+  }
+}
